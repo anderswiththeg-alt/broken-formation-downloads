@@ -1,30 +1,29 @@
-# Broken Formation 1.6
+# Broken Formation
 
-**[Download the Windows x64 playtest](https://github.com/anderswiththeg-alt/broken-formation-downloads/releases/download/v1.6/Broken-Formation-1.6-Windows-x64.zip)** · 285 MiB ZIP
+**[Download Broken Formation 1.7 for Windows x64](https://github.com/anderswiththeg-alt/broken-formation-downloads/releases/download/v1.7/Broken-Formation-1.7-Windows-x64.zip)** · 303 MiB ZIP
 
-Fly any of 35 aircraft in a quick battle or build your own formation. Version 1.6 adds new aircraft models, moving parts, cockpit details and aircraft-specific sound. Try the Realistic and Cinematic mixes from the same camera.
+Fly 35 aircraft across six fictional theaters. Escort Kite through the eight-chapter campaign, build a custom battle or fly with up to three friends. Solo play works offline.
 
-## Start a flight
+## First flight
 
-1. Download `Broken-Formation-1.6-Windows-x64.zip`. No account or password is needed.
-2. Right-click the ZIP and choose **Extract All**. Use a new folder so you can keep an older version.
-3. Open `Broken-Formation-1.6` and run **Broken Formation.exe**. Keep **Broken Formation.pck** beside it.
-4. Select **Quick battle → Fly now** for an F-22 against a J-20. Solo play works offline.
+1. Extract the entire ZIP into a new folder. Keep your earlier version if you still play it.
+2. Open **Broken-Formation-1.7** and run **Broken Formation.exe**. Keep the PCK file beside it.
+3. Choose **Quick battle → Fly now** to fly the F-22 against a J-20. Choose another plane in **Browse aircraft** or select **Inventory** to change its finish.
+4. Use **Settings → Controls** to adjust bindings. See **CONTROLS.txt** for the full flight guide.
 
-Existing players can use their saved settings and missions. Choose an empty slot when saving a new test scenario.
+## Invite a pilot
 
-## Try the aircraft
+Open **Private co-op → Host online**. Share the seven-character guest code privately. Other pilots enter it under **Guest code** and select **Join**. The host can **Add seats** if needed, then select **Launch**. Everyone needs 1.7.
 
-In **Browse aircraft**, highlight the F-14D and press **I** to inspect it. Press **M** to start the engines and change power. Use **Tab** to change views and **Space** to toggle movement. Compare the Tomcat’s wings with the Tu-95’s counter-rotating propellers. In flight, press **C** to switch between the cockpit and chase views.
+To save a friend, exchange the ten-character codes in **Friends & invites**, send a request and accept it on the other PC. Choose **Host & invite** and **Join invite** next time. The online relay has free service limits. See **HOSTING.txt** for rejoining, privacy and direct LAN play.
 
-For private co-op, all pilots need version 1.6 and a connection to the host. Read `HOSTING.txt` for setup. See `CONTROLS.txt` for keyboard and gamepad controls and `PLAYTEST.txt` for the flight checklist.
+## Downloads
 
-## Verify your download
+[Latest release and flight notes](https://github.com/anderswiththeg-alt/broken-formation-downloads/releases/latest) · [Version 1.6](https://github.com/anderswiththeg-alt/broken-formation-downloads/releases/tag/v1.6) · [1.6 flight guide](https://github.com/anderswiththeg-alt/broken-formation-downloads/blob/v1.6/README.md)
 
-The Windows archive contains 298,545,459 bytes. Its SHA-256 is
+The 1.7 Windows ZIP has the following SHA-256 checksum.
 
-```text
-42B7EE59CC9122D9B6160E484A12C57D05C64FEE226049E9271CB4088FB48278
-```
+~~~text
+216EF339F42B81346A1281727675FA016E003E41DA6C75BD2DAC8A3CA0702C16
+~~~
 
-Use the Windows ZIP linked above. GitHub’s automatic “Source code” links contain only this guide.
